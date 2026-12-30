@@ -7,6 +7,7 @@ players = {
     "O": "Player 2"
 }
 
+
 winning_combinations = (
     (0, 1, 2),
     (3, 4, 5),
